@@ -1,0 +1,3 @@
+Model,Precision,Recall,F1-score,Training Time (s),Inference Speed (sent/s),Memory (MB)
+BiLSTM-CRF,0.7924,0.8001,0.7962,487.5,7.08,17.1
+BiLSTM,0.7417,0.7764,0.7587,358.8,9.62,17.1
